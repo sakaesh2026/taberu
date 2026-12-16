@@ -1,0 +1,6 @@
+{
+  "name": "taberu-junban",
+  "private": true,
+  "scripts": { "check": "node tools/check.cjs" },
+  "devDependencies": { "fake-indexeddb": "^6.2.9", "jsdom": "^31.3.0" }
+}
